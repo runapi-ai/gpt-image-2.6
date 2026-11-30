@@ -1,0 +1,10 @@
+{
+  "name": "gpt-image-2.6",
+  "version": "0.2.0",
+  "description": "RunAPI GPT Image 2.6 skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
+  "skills": [
+    {
+      "path": "skills/gpt-image-2.6/SKILL.md"
+    }
+  ]
+}
